@@ -26,7 +26,7 @@ Pedí ayuda con `mv` en terminal, la conexión en SQLTools y consultas sobre pel
 | **Proactividad** | 2/5 | Preguntas reactivas, salvo aislar el fallo del `ORDER BY`. |
 | **Independencia** | 2/5 | Dependí de la IA para casi todas las consultas y no ajusté las respuestas por mi cuenta. |
 
-**Conversación:** [Ver conversación completa](https://claude.ai/chat/f80dff7a-0a2a-4a6e-a281-85f731cd7a41E)
+**Conversación:** [Ver conversación completa](https://claude.ai/share/16af6345-e574-4485-8e76-c7ca3076fd6d)
 
 # Uso de IA en prácticas SQL
 
@@ -65,4 +65,4 @@ La IA explicó los conceptos y escribió ejemplos desde cero (`CREATE TABLE pedi
 | **Proactividad** | 4/5 | Señaló la errata y propuso ejercicios sin que se los pidiera. |
 | **Independencia** | 3/5 | Escribí mi propia tabla, pero consulté cada decisión de tipo. |
 
-**Conversación:** [Ver conversación completa](https://claude.ai/chat/c7f6a0f1-faca-40e4-928d-0bec3e40c770)
+**Conversación:** [Ver conversación completa](https://claude.ai/share/4617ba15-ac1b-4873-a72c-eb634572d664)
