@@ -10,6 +10,6 @@ Ejercicios 1, 2 y 3 sobre la base de datos de películas (tabla `movies`), en SQ
 
 ## Cómo ejecutarlo
 
-1. Abrir `Ejercicio4.sql` en VS Code con la extensión SQLTools.
+1. Abrir `practica4.sql` en VS Code con la extensión SQLTools.
 2. Conectarse a la base de datos de películas.
 3. Seleccionar una consulta y ejecutarla.

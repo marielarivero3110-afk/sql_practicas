@@ -12,6 +12,9 @@ Repaso de las prácticas 1 a 5 sobre las bases de datos `world`, `crash` y `movi
 
 ## Cómo ejecutarlo
 
-1. Abrir `Ejercicio6.sql` en VS Code con la extensión SQLTools.
-2. Conectarse a la base de datos que indica cada ejercicio entre paréntesis (`movies` corresponde a `moviebig.db`).
+1. Abrir `practica6.sql` en VS Code con la extensión SQLTools.
+2. Conectarse a la base de datos de cada ejercicio:
+   - `world.db`: 1, 2, 6, 9, 10, 13, 14, 15 y 16.
+   - `moviebig.db`: 3, 4, 7, 11, 19 y 20.
+   - `crash.db`: 5, 8, 12, 17 y 18.
 3. Seleccionar una sola consulta y ejecutarla.

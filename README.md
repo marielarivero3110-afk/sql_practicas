@@ -16,7 +16,7 @@ Código SQL de las prácticas 1, 2, 3, 4 y 6 de la asignatura de Bases de Datos,
 2. Conectarlo a la base de datos correspondiente.
 3. Ejecutar cada consulta seleccionándola y pulsando `Cmd + E, Cmd + E`.
 
-En la práctica 6 cada ejercicio indica entre paréntesis qué base de datos usa.
+El README de la práctica 6 indica qué base de datos usa cada ejercicio.
 
 Las bases de datos (`.db`) no se incluyen en el repositorio.
 
